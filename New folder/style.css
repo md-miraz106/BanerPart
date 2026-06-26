@@ -1,0 +1,49 @@
+.banner-img{
+    height: 90vh;
+    object-fit: cover;
+    filter: brightness(45%);
+}
+
+.carousel-caption{
+    bottom: 50%;
+    transform: translateY(50%);
+}
+
+.carousel-caption h1{
+    font-size: 60px;
+    font-weight: bold;
+}
+
+.carousel-caption p{
+    font-size: 22px;
+    margin: 20px 0;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon{
+    width: 50px;
+    height: 50px;
+    background-size: 100%;
+}
+
+.carousel-indicators button{
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+}
+
+@media(max-width:768px){
+
+    .banner-img{
+        height:70vh;
+    }
+
+    .carousel-caption h1{
+        font-size:35px;
+    }
+
+    .carousel-caption p{
+        font-size:18px;
+    }
+
+}
